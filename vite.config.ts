@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/codealpha_tasks2/',
     plugins: [
       react(),
       tailwindcss(),
